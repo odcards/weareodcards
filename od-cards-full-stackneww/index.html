@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OD Cards — Shop</title>
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="header"><div class="inner">
+  <div class="brand">🂡 OD Cards</div>
+  <nav class="nav">
+    <a class="btn ghost" href="index.html">Shop</a>
+    <a class="btn ghost" href="auctions.html">Auctions</a>
+    <a class="btn" href="admin.html">Admin</a>
+  </nav>
+</div></header>
+
+<main class="container">
+  <h2>Live eBay Listings</h2>
+  <div class="row" style="margin:.6rem 0">
+    <button id="prev" class="btn ghost">Prev</button>
+    <span class="badge" id="pageinfo">Page 1</span>
+    <button id="next" class="btn ghost">Next</button>
+  </div>
+  <div id="grid" class="grid"></div>
+  <p class="note" id="errnote"></p>
+</main>
+
+<footer class="footer">© <span id="y"></span> OD Cards</footer>
+<script src="utils.js"></script><script src="shop.js"></script>
+<script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body></html>
